@@ -1,0 +1,2 @@
+int Square(int a);
+
